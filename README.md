@@ -1,2 +1,2 @@
-# MOMClubIYKYK
-MOM Club Mahjong Site
+# SJD Mahjong
+SJD Mahjong Site
